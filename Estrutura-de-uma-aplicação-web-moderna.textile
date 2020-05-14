@@ -4,7 +4,7 @@ Os códigos fontes deverão estar dentro de Main, no package definido na criaç�
 
 Packages por definição de escopo/arquitura:
 
-	• Domain / Model: Classes que implementam os objetos da aplicação, responsaveis somente por apresentar a estrutura de um objeto, seus atributos e métodos básicos getters/setters/constructors/HashCode e etc pode-se ter definições/ Annotations de ORM (Mapeamento de objeto relacional), se utilizado JPA/Hibernate, a mesma terá anotações como @Entity @Id @Colums e etc.
+	• Domain / Model: Classes que implementam os objetos da aplicação, responsaveis somente por apresentar a estrutura de um objeto, seus atributos e métodos básicos getters/setters/constructors/HashCode e etc pode-se ter definições/ Annotations de ORM (Mapeamento de objeto relacional), se utilizado uma especificação como JPA, no qual pode-se implementar com o Hibernate, a mesma terá anotações como @Entity @Id @Colums e etc.
 
 	• Controllers/Resources: Responsáveis por controlar a aplicação, as classes controllers são acessadas por endpoints que por sua vez são acessadas pela definição da URL no browser, sendo o sistema de arquivos da aplicação funcionando por diretórios. Logo -> localhost:8080/categorias, irá acessar o @RestController com valor mapeado para "/categorias".
 
